@@ -23,11 +23,6 @@ body, input, textarea, .ty-button {
     font-family: "Cantarell", sans-serif;
 }
 
-.ty-container {
-    align-items: center;
-    text-align: center;
-}
-
 .ty-button {
     background-color: var(--black);
     color: white;
@@ -304,6 +299,19 @@ footer {
     display: flex;
     flex-direction: column;
     gap: 20px;
+}
+
+.ty-container {
+    align-items: center;
+    text-align: center;
+    border-radius: 5px;
+    background-color: #f2f2f2;
+    padding: 20px;
+    min-height: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin: 0 auto;
 }
 
 form {
