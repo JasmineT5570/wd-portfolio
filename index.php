@@ -2,7 +2,7 @@
 
 $hero_caption = "Website by Jasmine Thao";
 
-$hero_class = "";
+$hero_class = "hero-home";
 
 include("{$_SERVER["DOCUMENT_ROOT"]}/includes/header.php"); 
 

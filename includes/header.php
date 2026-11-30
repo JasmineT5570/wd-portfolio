@@ -86,7 +86,7 @@ else {
     <title> Jasmine | <?= $folder_name ?> </title>
 </head>
 
-<body id="top" class="<?= $hero_class ?>">
+<body id="top">
     <div class="wrapper">
         <header>
             <nav><a href="/index.php">
@@ -102,10 +102,12 @@ else {
                 </ul>
             </nav>
 
+            <div class="<?= $hero_class ?>">
             <section class="hero">
                 <div class="hero-overlay">
                     <h1><?= $folder_name ?></h1>
                     <p><?= $hero_caption ?></p>
                 </div>
             </section>
+            </div>
         </header>

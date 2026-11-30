@@ -72,8 +72,10 @@ body {
 
 /*HERO CSS*/
 .hero {
+    width: fit-content;
     position: relative;
     min-height: 400px;
+    background: white;
     background: url(/css/images/hero-bg.png);
     background-size: cover;
     display: flex;
@@ -81,16 +83,24 @@ body {
     padding: 60px 5%;
 }
 
-.hero-contact .hero {
-    background: lightgreen;
+.hero-contact {
+    background:  url(/css/images/hero-contact.png);
 }
 
-.hero-about .hero {
-    background: lightgoldenrodyellow;
+.hero-home {
+    background:  url(/css/images/hero-home.png);
 }
 
-.hero-portfolio .hero {
-    background: lightskyblue
+.hero-about {
+    background:  url(/css/images/hero-about.png);
+}
+
+.hero-portfolio {
+    background:  url(/css/images/hero-portfolio.png);
+}
+
+.hero-contact, .hero-home, .hero-about, .hero-portfolio {
+    background-size: 15%;
 }
 
 .hero-overlay {
