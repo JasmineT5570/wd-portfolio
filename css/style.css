@@ -60,7 +60,7 @@ body {
     flex-direction: column;
     min-height: 100dvh;
     margin: 0 auto;
-    background-color: var(--blue-light);
+    background-color: whitesmoke;
 }
 
 
@@ -199,6 +199,29 @@ main {
 .portfolio-main, .about-main, .contact-main {
     gap: 20px;
     flex-direction: column;
+}
+
+.assignment-card {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    background: var(--blue-dark);
+    border-radius: 5px;
+    padding: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: box-shadow 0.3s ease;
+    color: white;
+    justify-content: center;
+    text-align: center;
+
+
+    img {
+        max-width: 500px;
+        height: auto;
+        display: block;
+        margin: 0 auto;
+        border-radius: 5px;
+    }
 }
 
 .about-content {
