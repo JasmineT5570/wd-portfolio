@@ -8,7 +8,7 @@ include("{$_SERVER["DOCUMENT_ROOT"]}/includes/header.php");
 
 ?>
 
-    <main class="contact-main">
+    <main class="contact-main" data-aos="fade-right">
         <div class="contact-info">
             <h2>Email and Phone</h2>
             <p><a href="mailto:JasmineT5570@gmail.com">JasmineT5570@gmail.com</a></p>

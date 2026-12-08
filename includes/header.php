@@ -82,11 +82,19 @@ else {
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cantarell:ital,wght@0,400;0,700;1,400;1,700&family=Playpen+Sans:wght@100..800&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <script src="/js/script.js" defer></script>
     <title> Jasmine | <?= $folder_name ?> </title>
 </head>
 
 <body id="top">
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<script>
+  AOS.init();
+</script>
+
     <div class="wrapper">
         <header>
             <nav><a href="/index.php">
@@ -105,8 +113,8 @@ else {
             <div class="<?= $hero_class ?>">
             <section class="hero">
                 <div class="hero-overlay">
-                    <h1><?= $folder_name ?></h1>
-                    <p><?= $hero_caption ?></p>
+                    <h1 data-aos="fade-down"><?= $folder_name ?></h1>
+                    <p data-aos="fade-up"><?= $hero_caption ?></p>
                 </div>
             </section>
             </div>

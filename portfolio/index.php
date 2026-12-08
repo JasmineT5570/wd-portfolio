@@ -9,8 +9,9 @@ include("{$_SERVER["DOCUMENT_ROOT"]}/includes/header.php");
 ?>
 
     <main class="portfolio-main">
-        <div class="assignment-card">
-        <img src="/css/images/character-website.webp" alt="Character Showcase Website">
+        <div class="assignment-card" data-aos="fade-right">
+        <img src="/css/images/character-website.webp" alt="Character Showcase Website home page. Displays
+        drawn character designs on a card.">
         <div class="assignment-card-content">
         <h2>Character Showcase Portfolio</h2>
         <p>This was my final project for my Web Emerging Technologies course. The main focus was 
@@ -23,8 +24,9 @@ include("{$_SERVER["DOCUMENT_ROOT"]}/includes/header.php");
 
         </div>
 
-        <div class="assignment-card">
-        <img src="/css/images/butterfly-website.webp" alt="Butterfly Species Cards">
+        <div class="assignment-card" data-aos="fade-right">
+        <img src="/css/images/butterfly-website.webp" alt="Butterfly Species Cards displaying different 
+        butterfly species with images, descriptions, and links.">
         <div class="assignment-card-content">
         <h2>Butterfly Species Card</h2>
         <p>This project was my final project for my Web Front End Design 1 course. The main focus
@@ -36,8 +38,9 @@ include("{$_SERVER["DOCUMENT_ROOT"]}/includes/header.php");
         </div>
         </div>
 
-        <div class="assignment-card">
-        <img src="/css/images/art-website.webp" alt="Art Website">
+        <div class="assignment-card" data-aos="fade-right">
+        <img src="/css/images/art-website.webp" alt="Art Website displaying an art portfolio home page,
+        introducing the user to the artist.">
         <div class="assignment-card-content">
         <h2>Art Website</h2>
         <p>This project is my capstone the Web Development Career Experience course. It is

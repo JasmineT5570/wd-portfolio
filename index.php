@@ -10,8 +10,8 @@ include("{$_SERVER["DOCUMENT_ROOT"]}/includes/header.php");
 
     <main class="home-main">
         <section class="section-flex">
-        <h2>Hi, I'm Jasmine</h2>
-            <p>I'm a student at Northeast Wisconsin Technical College (NWTC). I specialize 
+        <h2 data-aos="fade-right">Hi, I'm Jasmine</h2>
+            <p data-aos="fade-left">I'm a student at Northeast Wisconsin Technical College (NWTC). I specialize 
             in web development and design. Throughout this program, I've learned just how
             difficult it can be to create a successful, functioning website that also appeals
             to an audience. While the process can be challenging, I find it incredibly rewarding
@@ -19,8 +19,8 @@ include("{$_SERVER["DOCUMENT_ROOT"]}/includes/header.php");
         </section>
 
         <section class="section-flex">
-        <h2>Skills</h2>
-        <ul>
+        <h2 data-aos="fade-right">Skills</h2>
+        <ul data-aos="fade-left">
             <li>HTML</li>
             <li>CSS</li>
             <li>JavaScript</li>
@@ -30,8 +30,8 @@ include("{$_SERVER["DOCUMENT_ROOT"]}/includes/header.php");
         </section>
 
         <section class="section-flex">
-            <h2>Courses</h2>
-                <ul>
+            <h2 data-aos="fade-right">Courses</h2>
+                <ul data-aos="fade-left">
                     <li>Website Coding</li>
                     <li>Web Front End Design 1</li>
                     <li>WordPress Theme Development</li>
