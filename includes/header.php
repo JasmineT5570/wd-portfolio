@@ -96,6 +96,7 @@ else {
 </script>
 
     <div class="wrapper">
+        <div class="header-container">
         <header>
             <nav><a href="/index.php">
                     <img src="/css/images/wd-logo.png" alt="Website Logo, return to home page."></a>
@@ -109,6 +110,7 @@ else {
                     <li><a href="/contact/index.php">contact</a></li>
                 </ul>
             </nav>
+        </div>
 
             <div class="<?= $hero_class ?>">
             <section class="hero">
