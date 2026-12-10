@@ -31,9 +31,10 @@ body, input, textarea, .ty-button {
     border-radius: 4px;
     cursor: pointer;
     text-transform: uppercase;
+    transition: background-color 0.3s ease;
 }
 
-.button:hover {
+.ty-button:hover {
     background-color: var(--blue-normal);
 }
 
@@ -203,7 +204,7 @@ main {
 
 .assignment-card {
     display: flex;
-    flex-direction: row;
+    flex-direction: column;
     gap: 20px;
     background: var(--blue-dark);
     border-radius: 5px;
@@ -217,16 +218,66 @@ main {
 
 
     img {
+        width: 100%;
         max-width: 500px;
         height: auto;
         display: block;
         margin: 0 auto;
         border-radius: 5px;
+        border: none;
     }
 }
 
-.about-content {
-    padding: 0;
+.assignment-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.card-btn {
+    background: var(--blue-light);
+    width: fit-content;
+    margin: 0 auto;
+    padding: 10px;
+    border-radius: 999px;
+    text-decoration: none;
+}
+
+.about-card {
+    display: flex;
+    flex-direction: column;
+    background: var(--blue-dark);
+    border-radius: 5px;
+    padding: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: box-shadow 0.3s ease;
+    color: white;
+    justify-content: space-evenly;
+    align-items: center;
+    text-align: center;
+
+    img {
+        width: 100%;
+        max-width: 350px;
+        height: auto;
+        display: block;
+        margin: 0 auto;
+        border-radius: 999px;
+        border: none;
+    }
+}
+
+.about-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+
+    p {
+        max-width: 60ch;
+        margin-left: auto;
+        margin-right: auto;
+    }
 }
 
 .card {
@@ -320,7 +371,7 @@ footer {
 
 .container {
     border-radius: 5px;
-    background-color: #f2f2f2;
+    background-color: whitesmoke;
     padding: 20px;
     min-height: 500px;
     display: flex;
@@ -402,13 +453,40 @@ a:hover {
 a:active {
     color: white;
 }
+
+a.card-btn {
+    color: var(--blue-dark);
+    transition: background ease 0.3s, box-shadow ease 0.3s;
+}
+
+a.card-btn:hover {
+    background: whitesmoke;
+    box-shadow: whitesmoke 0px 0px 10px;
+}
 /*LOVEHATE CSS END*/
 
 
 
 /*MEDIA CSS*/
 @media screen and (min-width: 768px) {
+    .assignment-card,
+    .about-card {
+        flex-direction: row;
+    }
 
+    .assignment-card img,
+    .about-card img {
+        width: auto;
+        border: whitesmoke double 10px;
+    }
+
+    .about-cards {
+        padding: 50px;
+    }
+
+    nav ul {
+        gap: 20px;
+    }
 }
 
 @media screen and (min-width: 1024px) {

@@ -32,15 +32,16 @@ include("{$_SERVER["DOCUMENT_ROOT"]}/includes/header.php");
         <section class="section-flex">
             <h2 data-aos="fade-right">Courses</h2>
                 <ul data-aos="fade-left">
-                    <li>Website Coding</li>
+                    <li>Website Coding HTML & CSS</li>
                     <li>Web Front End Design 1</li>
-                    <li>WordPress Theme Development</li>
+                    <li>Database Development</li>
+                    <li>SQL Programming</li>
                     <li>JavaScript and DOM</li>
                     <li>Advanced Web Front-End UI/UX</li>
                     <li>Web Emerging Technologies</li>
                     <li>PHP</li>
                     <li>JS Node</li>
-                    <li>(Add more)</li>
+                    <li>Programming in C#</li>
                 </ul>
         </section>
     </main>

@@ -12,7 +12,7 @@ include("{$_SERVER["DOCUMENT_ROOT"]}/includes/header.php");
         <div class="ty-container">
             <h1>Thank You!</h1>
             <p>Your message has been successfully sent. We will get back to you soon.</p>
-            <a href="../index.php"><button class="ty-button">Back to home</button></a>
+            <a href="../index.php"><button class="ty-button">« Back to home</button></a>
         </div>
     </main>
 
